@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Código Divino</title>
+<meta name="claude:search" content="Página de ventas en español para Código Divino, una biblioteca digital de 10 materiales de estudio bíblico (Génesis, Éxodo, Levítico explicados versículo por versículo, 170 bosquejos de Josué, devocionales y bonos). El visitante lee la oferta, prueba una vista previa de versículos y pasa al checkout. Estética oscura azul noche con dorado, al estilo de una landing page de infoproducto.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: reverente y cálida, pero directa: copy de respuesta directa para público cristiano hispano.
+   IDEA: la página se comporta como una Biblia de estudio abierta de noche: tapa azul noche, letras doradas, páginas de pergamino.
+   PICTURE: la colección real de libros (mockups del producto) brillando sobre fondo nocturno.
+   COLOUR and TYPE: azul noche #0f1b2b + pergamino #f6efe1, dorado #d8a93b de acento, verde #1ea84f solo para comprar. Cinzel (como la tapa) + Lora + Inter.
+   LAYOUT: bandas a todo el ancho alternando noche y pergamino; un CTA verde después de cada bloque; barra fija de compra en móvil. */
+:root{color-scheme:light;--night:#0f1b2b;--night2:#16263b;--parch:#f6efe1;--paper:#fffaf0;--ink:#1f1a14;--mute:#5d5347;--gold:#d8a93b;--gold2:#f0cf7a;--buy:#1ea84f;--buyd:#178a40;--line:#e6dac2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.1;text-wrap:balance;margin:0 0 .5em}
+h2{font-size:clamp(28px,4.2vw,44px)}
+p{margin:0 0 1em}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.wrap{max-width:1120px;margin:0 auto}.narrow{max-width:760px;margin:0 auto}
+.c{text-align:center}
+.dark{background:var(--night);color:#f3ecdf}.dark .sub{color:#c9bfae}
+.parch{background:var(--parch)}
+.sub{color:var(--mute);font-size:18px;max-width:640px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:16px 34px;border-radius:14px;background:var(--buy);color:#fff;font:800 18px/1.2 Inter,sans-serif;text-decoration:none;text-transform:uppercase;letter-spacing:.02em;box-shadow:0 6px 0 var(--buyd),0 14px 30px rgba(30,168,79,.35);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible{outline:3px solid var(--gold2);outline-offset:4px}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin-top:18px;font-size:14px;opacity:.85}
+.trust span::before{content:"✓ ";color:var(--gold)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(15,27,43,.96);backdrop-filter:blur(6px);border-bottom:1px solid rgba(216,169,59,.25)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;padding:10px max(5vw,18px);max-width:none}
+.logo{font:700 20px Cinzel,serif;color:#fff;text-decoration:none}.logo b{color:var(--gold)}
+.top a.mini{background:var(--buy);color:#fff;text-decoration:none;font:800 13px Inter;padding:11px 16px;border-radius:10px;text-transform:uppercase}
+.hero{background:radial-gradient(ellipse at 70% 40%,#22385a 0%,var(--night) 60%);color:#fff;text-align:center;padding-top:clamp(36px,5vw,64px)}
+.pill{display:inline-block;border:1px solid var(--gold);color:var(--gold2);border-radius:99px;padding:6px 16px;font-size:14px;font-weight:600;margin-bottom:20px}
+.hero h1{font-size:clamp(32px,5.4vw,58px);max-width:940px;margin:0 auto .35em}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero .sub{color:#d6ccba;font-size:clamp(17px,2vw,20px);max-width:700px}
+.heroimg{max-width:680px;margin:28px auto 30px;border-radius:20px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(216,169,59,.2)}
+.heroimg img{display:block;width:100%;height:auto}
+</style>
+<header class="top"><div class="wrap"><a class="logo" href="#">Código <b>Divino</b></a><a class="mini cta" href="#oferta">Comprar ahora</a></div></header>
+
+<section class="band hero">
+  <div class="wrap">
+    <span class="pill">📖 Biblioteca digital · 10 materiales en PDF</span>
+    <h1>Comprende la Biblia de principio a fin <em>sin sentirte perdido nunca más</em></h1>
+    <p class="sub">El estudio visual y versículo por versículo que te explica lo que lees, te muestra cómo aplicarlo y te da material listo para enseñar en tu iglesia, célula o familia.</p>
+    <div class="heroimg"><img src="hero.jpg" alt="Colección Código Divino: Josué, 30 días de oración, Génesis, Éxodo, Levítico y 5 regalos exclusivos" width="750" height="680"></div>
+    <a class="btn cta" href="#oferta">Quiero comprender la Biblia →</a>
+    <div class="trust"><span>Acceso inmediato</span><span>Garantía de 7 días</span><span>Pago 100% seguro</span><span>Lee en celular, tablet o PC</span></div>
+  </div>
+</section>
+
+<style>
+.pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin:30px 0}
+.pain{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+.pain i{flex:none;width:30px;height:30px;border-radius:50%;background:#fbe5e2;color:#c0392b;display:grid;place-items:center;font-style:normal;font-weight:800}
+.pain b{display:block;font-size:17px}.pain span{color:var(--mute);font-size:15px}
+.turn{font:italic 21px/1.5 Lora,serif;max-width:720px;margin:10px auto 0}
+</style>
+<section class="band parch">
+  <div class="wrap c">
+    <h2>¿Te identificas con alguna de estas situaciones?</h2>
+    <div class="pains" style="text-align:left">
+      <div class="pain"><i>✕</i><div><b>Lees y no entiendes</b><span>Empiezas Génesis con entusiasmo y en Levítico ya no sabes qué significa lo que estás leyendo.</span></div></div>
+      <div class="pain"><i>✕</i><div><b>Abandonas tus planes de lectura</b><span>Comienzas el año decidido a leer la Biblia completa y a las pocas semanas lo dejas.</span></div></div>
+      <div class="pain"><i>✕</i><div><b>Te da vergüenza cuando te preguntan</b><span>Quieres responder con seguridad, pero no sabes explicar el contexto ni el porqué.</span></div></div>
+      <div class="pain"><i>✕</i><div><b>Preparar una enseñanza te toma horas</b><span>Pastor, maestro o líder: buscas material serio y ordenado y terminas improvisando.</span></div></div>
+    </div>
+    <p class="turn">No es falta de fe ni de inteligencia. Lo que te ha faltado es <b>una guía clara, en orden y fácil de seguir.</b> Eso es exactamente el Código Divino.</p>
+  </div>
+</section>
+
+<style>
+.what{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center}
+.what img{width:100%;max-width:360px;display:block;margin:auto;filter:drop-shadow(0 24px 40px rgba(0,0,0,.25))}
+.ticks{list-style:none;padding:0;margin:20px 0 28px}.ticks li{padding:7px 0 7px 34px;position:relative}
+.ticks li::before{content:"✓";position:absolute;left:0;top:7px;width:24px;height:24px;border-radius:50%;background:var(--buy);color:#fff;font-size:14px;font-weight:800;display:grid;place-items:center}
+@media(max-width:760px){.what{grid-template-columns:1fr;text-align:center}.ticks{text-align:left}}
+</style>
+<section class="band">
+  <div class="wrap what">
+    <img src="cover.jpg" alt="Tapa del libro Código Divino" width="325" height="310">
+    <div>
+      <h2>¿Qué es el Código Divino?</h2>
+      <p>Es una <b>biblioteca espiritual completa</b> que te lleva paso a paso por los primeros libros de la Biblia, con explicaciones versículo por versículo, bosquejos listos, devocionales y guías prácticas, escrita en un lenguaje sencillo para que cualquier persona pueda entender y aplicar la Palabra de Dios.</p>
+      <ul class="ticks">
+        <li>Explicación clara del contexto, el significado y la aplicación</li>
+        <li>Material organizado: sabes exactamente qué leer y en qué orden</li>
+        <li>Bosquejos listos para predicar, enseñar o compartir en tu célula</li>
+        <li>Para leer en el celular, la tablet, la computadora o impreso</li>
+      </ul>
+      <a class="btn cta" href="#oferta">Quiero mi acceso →</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.items{display:grid;gap:14px;margin-top:34px}
+.item{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--night2);border:1px solid rgba(216,169,59,.22);border-radius:16px;padding:16px 20px;text-align:left}
+.item img{width:92px;height:auto;border-radius:4px;box-shadow:0 10px 24px rgba(0,0,0,.5)}
+.item h3{font-size:19px;color:var(--gold2);margin-bottom:4px}.item p{margin:0;color:#c9bfae;font-size:15.5px}
+.val{white-space:nowrap;font-size:14px;color:#a99d88;text-align:right}.val s{display:block}.val b{color:#5fd68a;font-size:15px}
+.tag{display:inline-block;background:var(--gold);color:var(--night);font:800 12px Inter;padding:3px 9px;border-radius:6px;margin-bottom:6px}
+.sec{font-family:Cinzel,serif;font-size:22px;color:#fff;margin:48px 0 4px}
+@media(max-width:600px){.item{grid-template-columns:70px minmax(0,1fr);gap:14px}.item img{width:70px}.val{grid-column:2;text-align:left}.val s{display:inline;margin-right:8px}}
+</style>
+<section class="band dark" id="incluye">
+  <div class="wrap c">
+    <h2>Todo lo que recibes hoy</h2>
+    <p class="sub">5 materiales principales + 5 regalos exclusivos. 10 libros digitales para estudiar, orar y enseñar.</p>
+    <div class="items" id="main"></div>
+    <p class="sec">🎁 + 5 bonos exclusivos de regalo</p>
+    <p class="sub" style="margin-bottom:0">Solo para quienes compran durante el precio de lanzamiento.</p>
+    <div class="items" id="bonus"></div>
+    <p style="margin-top:36px"><a class="btn cta" href="#oferta">Quiero los 10 materiales →</a></p>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:30px}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 22px;text-align:left}
+.step .n{width:44px;height:44px;border-radius:50%;background:var(--night);color:var(--gold2);font:700 20px Cinzel;display:grid;place-items:center;margin-bottom:12px}
+.step h3{font-size:19px}.step p{color:var(--mute);margin:0;font-size:15.5px}
+</style>
+<section class="band parch">
+  <div class="wrap c">
+    <h2>Así de fácil empiezas</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Haz tu compra</h3><p>Pago único y seguro con tarjeta, PayPal u otros medios disponibles en tu país.</p></div>
+      <div class="step"><div class="n">2</div><h3>Recibe en tu correo</h3><p>En minutos te llega el acceso a los 10 materiales para descargar o leer en línea.</p></div>
+      <div class="step"><div class="n">3</div><h3>Estudia 15 minutos al día</h3><p>Sigue el orden propuesto y en pocas semanas verás la Biblia con otros ojos.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px;text-align:left}
+.col{border-radius:18px;padding:26px}.col h3{font-size:20px}
+.col ul{list-style:none;padding:0;margin:0}.col li{padding:8px 0 8px 30px;position:relative;border-top:1px solid rgba(0,0,0,.07)}
+.antes{background:#f4ecec}.antes li::before{content:"✕";position:absolute;left:4px;color:#c0392b;font-weight:800}
+.despues{background:#e8f5ec}.despues li::before{content:"✓";position:absolute;left:4px;color:var(--buy);font-weight:800}
+@media(max-width:700px){.ba{grid-template-columns:1fr}}
+</style>
+<section class="band">
+  <div class="wrap c">
+    <h2>Tu vida espiritual antes y después</h2>
+    <div class="ba">
+      <div class="col antes"><h3>Antes del Código Divino</h3><ul>
+        <li>Lees por obligación y olvidas lo leído</li><li>Los libros del Antiguo Testamento te parecen difíciles</li><li>No sabes cómo explicar la Biblia a tus hijos</li><li>Preparas enseñanzas a última hora</li></ul></div>
+      <div class="col despues"><h3>Con el Código Divino</h3><ul>
+        <li>Entiendes el contexto y el mensaje de cada pasaje</li><li>Génesis, Éxodo y Levítico cobran sentido</li><li>Compartes historias bíblicas en familia con alegría</li><li>Tienes 170 bosquejos listos para enseñar</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin-top:30px}
+.who div{background:var(--night2);border-radius:16px;padding:24px 20px;border-top:3px solid var(--gold);text-align:left}
+.who .ic{font-size:30px}.who h3{font-size:18px;color:var(--gold2);margin:10px 0 6px}.who p{margin:0;color:#c9bfae;font-size:15px}
+</style>
+<section class="band dark">
+  <div class="wrap c">
+    <h2>¿Para quién es el Código Divino?</h2>
+    <div class="who">
+      <div><div class="ic">🙏</div><h3>Nuevos creyentes</h3><p>Una forma sencilla y ordenada de dar tus primeros pasos en la Palabra.</p></div>
+      <div><div class="ic">📜</div><h3>Pastores y maestros</h3><p>Bosquejos y explicaciones que ahorran horas de preparación.</p></div>
+      <div><div class="ic">🔥</div><h3>Líderes de célula</h3><p>Temas claros para guiar estudios y conversaciones profundas.</p></div>
+      <div><div class="ic">🏡</div><h3>Familias</h3><p>Historias bíblicas para leer juntos y sembrar fe en tus hijos.</p></div>
+    </div>
+    <p style="margin-top:34px"><a class="btn cta" href="#oferta">¡Esto es para mí! →</a></p>
+  </div>
+</section>
+
+<style>
+.prev{background:var(--night);color:#f3ecdf;border-radius:22px;padding:clamp(22px,4vw,40px);border:1px solid rgba(216,169,59,.35);box-shadow:0 24px 60px rgba(15,27,43,.25)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 22px}
+.chips button{min-height:44px;padding:10px 16px;border-radius:99px;border:1px solid rgba(216,169,59,.5);background:transparent;color:#f3ecdf;font:600 15px Inter;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--gold);color:var(--night);border-color:var(--gold)}
+.chips button:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+.verse{min-height:190px;background:var(--parch);color:var(--ink);border-radius:14px;padding:24px;text-align:left}
+.verse q{display:block;font:italic 22px/1.45 Lora,serif;quotes:"“" "”"}
+.verse .ref{color:var(--gold);font-weight:700;margin:8px 0 14px;display:block}
+.verse p{margin:0;color:var(--mute)}.verse small{display:block;margin-top:12px;color:#7a6c57;font-size:14px}
+</style>
+<section class="band parch">
+  <div class="narrow c">
+    <h2>Prueba una vista previa ahora</h2>
+    <p class="sub">Elige un libro y recibe una palabra para tu día, con una breve reflexión al estilo del Código Divino.</p>
+    <div class="prev">
+      <div class="chips" id="chips"></div>
+      <div class="verse" id="verse" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.offer{max-width:560px;margin:30px auto 0;background:#fff;color:var(--ink);border-radius:24px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);border:2px solid var(--gold)}
+.offer .hd{background:var(--gold);color:var(--night);font:800 14px Inter;text-transform:uppercase;letter-spacing:.06em;padding:12px}
+.offer .bd{padding:26px clamp(18px,4vw,34px) 30px}
+.offer img{width:100%;max-width:340px;height:auto;display:block;margin:0 auto 18px}
+.stack{list-style:none;padding:0;margin:0 0 18px;text-align:left;font-size:15.5px}
+.stack li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.stack li span:last-child{white-space:nowrap;color:var(--mute)}
+.stack li.tot{border:0;font-weight:800;font-size:17px}.stack li.tot span:last-child{color:#c0392b;text-decoration:line-through}
+.was{color:var(--mute);font-size:17px}.was s{color:#c0392b}
+.price{font:800 clamp(52px,10vw,72px)/1 Inter;color:var(--ink);margin:6px 0 2px;white-space:nowrap}.price small{font-size:.38em;vertical-align:super}
+.once{color:var(--mute);font-size:15px;margin-bottom:22px}
+.offer .btn{width:100%}
+.pay{font-size:13.5px;color:var(--mute);margin:14px 0 0}
+</style>
+<section class="band dark" id="oferta">
+  <div class="wrap c">
+    <span class="pill">⏳ Precio especial de lanzamiento</span>
+    <h2>Lleva hoy la biblioteca completa</h2>
+    <p class="sub">Menos de lo que cuesta un café para tener 10 materiales de estudio bíblico para siempre.</p>
+    <div class="offer">
+      <div class="hd">Paquete completo · 10 materiales</div>
+      <div class="bd">
+        <img src="books.jpg" alt="Los libros del paquete Código Divino" width="373" height="292">
+        <ul class="stack" id="stack"></ul>
+        <div class="was">De <s>29,99 US$</s> por solo</div>
+        <div class="price"><small>US$</small> 7,90</div>
+        <div class="once">Pago único · Acceso de por vida · Sin mensualidades</div>
+        <a class="btn cta" href="#">Sí, quiero el Código Divino →</a>
+        <p class="pay">🔒 Pago seguro por Hotmart · Pagas en la moneda de tu país · Acceso inmediato por correo</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.guar{display:grid;grid-template-columns:150px minmax(0,1fr);gap:28px;align-items:center;background:#fff;border:2px dashed var(--gold);border-radius:22px;padding:clamp(22px,4vw,36px)}
+.seal{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f6d77f,#c48d22);display:grid;place-items:center;text-align:center;color:var(--night);font:700 15px/1.15 Cinzel;box-shadow:0 10px 30px rgba(196,141,34,.4),inset 0 0 0 6px rgba(255,255,255,.35)}
+.seal b{display:block;font-size:46px}
+@media(max-width:600px){.guar{grid-template-columns:1fr;text-align:center}.seal{margin:auto}}
+</style>
+<section class="band parch">
+  <div class="narrow">
+    <div class="guar">
+      <div class="seal"><div><b>7</b>días de<br>garantía</div></div>
+      <div><h2 style="font-size:clamp(24px,3.4vw,32px)">Riesgo cero para ti</h2>
+      <p style="margin:0">Accede a todo el material, lee, estudia y aplica. Si en los próximos <b>7 días</b> sientes que el Código Divino no es para ti, pides el reembolso y Hotmart te devuelve el 100% de tu dinero. Sin preguntas y sin complicaciones.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+.faq summary{cursor:pointer;list-style:none;padding:18px 52px 18px 20px;font-weight:700;position:relative;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:14px;font-size:26px;color:var(--gold)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 20px 18px;margin:0;color:var(--mute)}
+</style>
+<section class="band">
+  <div class="narrow faq">
+    <h2 class="c">Preguntas frecuentes</h2>
+    <details><summary>¿Cómo recibo el material después de la compra?</summary><p>Inmediatamente después de confirmarse el pago recibirás en tu correo electrónico el acceso a la plataforma de Hotmart, donde podrás leer en línea o descargar los 10 materiales en PDF.</p></details>
+    <details><summary>¿Es un libro físico?</summary><p>No. Es un producto 100% digital. Así lo recibes al instante, sin costos de envío, y puedes imprimirlo si lo prefieres.</p></details>
+    <details><summary>¿Necesito conocimientos bíblicos previos?</summary><p>No. El material está escrito en lenguaje sencillo, pensado tanto para quien está comenzando como para líderes que quieren profundizar.</p></details>
+    <details><summary>¿Puedo leerlo en el celular?</summary><p>Sí. Los PDF se abren en cualquier celular, tablet o computadora.</p></details>
+    <details><summary>¿Puedo pagar en la moneda de mi país?</summary><p>Sí. El checkout de Hotmart convierte el precio automáticamente y acepta tarjetas, PayPal y otros medios de pago según tu país.</p></details>
+    <details><summary>¿Por qué un precio tan bajo?</summary><p>Queremos que el mayor número de personas tenga acceso a la Palabra explicada con claridad. Es un precio especial de lanzamiento y puede subir en cualquier momento.</p></details>
+    <details><summary>¿Y si no me gusta?</summary><p>Tienes 7 días de garantía. Si no quedas satisfecho, solicitas el reembolso y recibes el 100% de tu dinero de vuelta.</p></details>
+  </div>
+</section>
+
+<style>
+.final{text-align:center;background:radial-gradient(ellipse at 50% 0%,#22385a,var(--night) 70%)}
+.final q{display:block;font:italic clamp(20px,2.6vw,26px)/1.5 Lora,serif;color:var(--gold2);max-width:680px;margin:0 auto 6px;quotes:"“" "”"}
+footer{background:#0a131f;color:#8f8676;text-align:center;font-size:13.5px;padding:26px 18px 96px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(15,27,43,.97);border-top:1px solid rgba(216,169,59,.3);transform:translateY(110%);transition:transform .25s}
+.bar.on{transform:none}.bar .btn{width:100%;min-height:52px;font-size:16px;box-shadow:0 4px 0 var(--buyd)}
+@media(max-width:760px){.bar{display:block}}
+@media(min-width:761px){footer{padding-bottom:26px}}
+</style>
+<section class="band dark final">
+  <div class="narrow">
+    <q>Lámpara es a mis pies tu palabra, y lumbrera a mi camino.</q>
+    <p style="color:#c9bfae">Salmo 119:105</p>
+    <h2 style="margin-top:26px">Tu próximo paso empieza hoy</h2>
+    <p class="sub">Dentro de unos minutos puedes estar abriendo el Génesis con una comprensión que nunca tuviste.</p>
+    <a class="btn cta" href="#oferta">Quiero el Código Divino →</a>
+    <div class="trust"><span>Acceso inmediato</span><span>Garantía de 7 días</span><span>Pago único</span></div>
+  </div>
+</section>
+<footer>© 2026 Código Divino · Todos los derechos reservados.<br>Este producto no garantiza resultados específicos; el crecimiento espiritual depende de la dedicación de cada persona.</footer>
+<div class="bar" id="bar"><a class="btn cta" href="#oferta">Comprar ahora · 7,90 US$</a></div>
+
+<script>
+{
+const CHECKOUT='https://pay.hotmart.com/O102298813H?checkoutMode=10&bid=1796776055028';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const main=[
+ ['b_josue.jpg','170 Bosquejos del Libro de Josué','Bosquejos temáticos con enseñanzas, aplicaciones y oraciones: listos para predicar o enseñar.',27],
+ ['b_oracion.jpg','30 Días de Oración con Versículos del Pentateuco','Una guía diaria para fortalecer tu vida de oración durante 30 días con la Palabra.',17],
+ ['b_genesis.jpg','Génesis Explicado Versículo por Versículo','Del origen del mundo a José en Egipto: el porqué de cada pasaje, con reflexiones prácticas.',19],
+ ['b_exodo.jpg','Éxodo Explicado Versículo por Versículo','La liberación de Israel explicada con claridad y aplicada a tus propios desiertos.',19],
+ ['b_levitico.jpg','Levítico Explicado Versículo por Versículo','Por fin entiende las leyes, ofrendas y fiestas, y cómo apuntan a Cristo.',17]];
+const bonus=[
+ ['b_mand.jpg','Los 10 Mandamientos: Historia y Aplicación Espiritual','Su contexto original y cómo vivirlos hoy.',12],
+ ['b_milagros.jpg','Los Milagros de Jesús','Cada milagro explicado con su enseñanza para tu fe.',12],
+ ['b_historias.jpg','Historias Bíblicas para toda la Familia','Para leer con tus hijos y sembrar la Palabra en casa.',15],
+ ['b_devo.jpg','Devocionales de Poder: 30 días para profundizar tu fe','Un devocional por día para empezar con Dios.',12],
+ ['b_manual.jpg','Manual de Interpretación Bíblica para Principiantes','Aprende a leer e interpretar la Biblia por ti mismo.',19]];
+const card=(x,i,isB)=>`<div class="item"><img src="${x[0]}" alt="" width="92" height="160" loading="lazy"><div>${isB?`<span class="tag">BONO ${i+1}</span>`:''}<h3>${esc(x[1])}</h3><p>${esc(x[2])}</p></div><div class="val"><s>${x[3]} US$</s><b>${isB?'GRATIS':'Incluido'}</b></div></div>`;
+document.getElementById('main').innerHTML=main.map((x,i)=>card(x,i,false)).join('');
+document.getElementById('bonus').innerHTML=bonus.map((x,i)=>card(x,i,true)).join('');
+const all=[...main,...bonus],tot=all.reduce((a,x)=>a+x[3],0);
+document.getElementById('stack').innerHTML=all.map(x=>`<li><span>${esc(x[1].split(':')[0])}</span><span>${x[3]} US$</span></li>`).join('')+`<li class="tot"><span>Valor total</span><span>${tot} US$</span></li>`;
+
+const V=[
+ ['Génesis','En el principio creó Dios los cielos y la tierra.','Génesis 1:1','Todo comienza con Dios, también tu historia. Antes de cualquier problema, Él ya estaba ahí, poniendo orden en el caos.','Génesis Explicado'],
+ ['Éxodo','Jehová peleará por vosotros, y vosotros estaréis tranquilos.','Éxodo 14:14','Frente al mar, Israel no tenía salida. Dios no siempre quita el obstáculo: a veces lo abre en dos.','Éxodo Explicado'],
+ ['Levítico','Amarás a tu prójimo como a ti mismo.','Levítico 19:18','Este mandamiento que Jesús citó nació en Levítico. Las leyes de santidad siempre fueron, en el fondo, leyes de amor.','Levítico Explicado'],
+ ['Josué','Esfuérzate y sé valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo.','Josué 1:9','Dios no le pidió a Josué que no tuviera miedo por sus fuerzas, sino por Su compañía.','170 Bosquejos de Josué'],
+ ['Salmos','Lámpara es a mis pies tu palabra, y lumbrera a mi camino.','Salmo 119:105','La Palabra no siempre ilumina todo el camino, pero sí el siguiente paso.','Devocionales de Poder'],
+ ['Milagros','¿No te he dicho que si crees, verás la gloria de Dios?','Juan 11:40','Ante la tumba de Lázaro, Jesús invitó a creer antes de ver. La fe abre la puerta al milagro.','Los Milagros de Jesús']];
+const chips=document.getElementById('chips'),out=document.getElementById('verse');
+chips.innerHTML=V.map((v,i)=>`<button type="button" data-i="${i}" aria-pressed="false">${esc(v[0])}</button>`).join('');
+const show=i=>{const v=V[i];chips.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));
+ out.innerHTML=`<q>${esc(v[1])}</q><span class="ref">${esc(v[2])}</span><p>${esc(v[3])}</p><small>📖 Profundiza este tema en: <b>${esc(v[4])}</b></small>`;};
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
+show(0);
+
+document.querySelector('#oferta .offer .btn').href=CHECKOUT;
+document.querySelectorAll('#oferta .offer .btn').forEach(a=>{a.target='_blank';a.rel='noopener'});
+const bar=document.getElementById('bar'),off=document.getElementById('oferta');
+let offerVis=false;
+const io=new IntersectionObserver(es=>{es.forEach(e=>{offerVis=e.isIntersecting});upd()});io.observe(off);
+const upd=()=>bar.classList.toggle('on',scrollY>500&&!offerVis);
+addEventListener('scroll',upd,{passive:true});
+}
+</script>
+</body>
+</html>
